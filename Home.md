@@ -12,6 +12,6 @@ No | Task | Status
 5 | Create Test Case for You Tube Voice Challenge | Pending
 6 | Create Test Case for Cartoon Challenge | Pending
 7 | Create Test Case for Try Not To Laugh | Pending
-8 | Run the Test From Remote | Pending
-9 | Run the test from Other Browsers | Pending
+8 | Run the Test Script via Remote Access | Pending
+9 | Run the test Script on both Chrome and Firefox | Pending
 
