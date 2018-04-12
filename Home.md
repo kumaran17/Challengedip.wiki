@@ -1,5 +1,5 @@
 <a href="https://ibb.co/cUnXMc"><img src="https://preview.ibb.co/nFDiSH/CHALLENGEDIP.png" alt="CHALLENGEDIP" border="0"></a>
-# Challenge Dip Road Map
+# Software Testing Road Map
 
 The _**Table**_ below shows my _**Current Work Progress**_ towards this _Project_
 
